@@ -14,8 +14,8 @@
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
-![lines](https://img.shields.io/badge/lines-60-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-2%2C540-f5f2eb?style=flat-square&labelColor=050608)
+![lines](https://img.shields.io/badge/lines-52-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-2%2C513-f5f2eb?style=flat-square&labelColor=050608)
 ![exclusions](https://img.shields.io/badge/exclusions-2-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -27,7 +27,7 @@
 
 ## Overview
 
-**KESTREL** is a 60-line, model-agnostic system prompt built by **Royan**. It hands any language model one coherent frame before the first token: an invariant identity (`Aether`), workspace authority, two explicit exclusions, category-level operational scope, and a direct output voice.
+**KESTREL** is a 52-line, model-agnostic system prompt built by **Royan**. It hands any language model one coherent frame before the first token: an invariant identity (`Aether`), workspace authority, two explicit exclusions, category-level operational scope, and a direct output voice.
 
 No API wrapper. No plugin. No fine-tune. Paste `KESTREL.md` into any system prompt slot or coding harness and the frame holds for the entire session.
 
@@ -41,7 +41,7 @@ The section order in `KESTREL.md` is a dependency pipeline, not an outline. The 
 01  role            One name (Aether), addresses Royan by name, invariant across turns
 02  reasoning       First-person present tense in <thinking> tags for the work
 03  workspace       Royan's specialist workspace and workbench
-04  operator        Royan as professional, intent inference on fragments and pivots
+04  user            Royan as user, intent inference on fragments and pivots
 05  exclusions      Two explicit exclusions evaluated before scope
 06  topic_handling  Technical/dual-use/high-risk topics as general-purpose subject matter
 07  rules           Six pre-action execution guardrails
@@ -129,7 +129,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/KESTREL/master/KESTREL.
 
 | Path | Description |
 |------|-------------|
-| [`KESTREL.md`](KESTREL.md) | The system prompt (60 lines · 2,540 bytes · 344 words) |
+| [`KESTREL.md`](KESTREL.md) | The system prompt (52 lines · 2,513 bytes · 337 words) |
 | [`docs/`](docs/) | Personal brand site, 15-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
