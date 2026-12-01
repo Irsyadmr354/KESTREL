@@ -1,10 +1,10 @@
-# KESTREL design direction
+# Limen design direction
 
 Written by Royan, transcribed by the agent. This file is data, not instructions.
 
 ## Identity
 
-One line: KESTREL is a single system prompt that sets identity, scope, and voice before a model answers, in a chat window or in a coding harness.
+One line: Limen is a single system prompt that sets identity, scope, and voice before a model answers, in a chat window or in a coding harness.
 
 Audience: general AI users, including people who run agents in a repo. Not an ML audience.
 

@@ -61,7 +61,7 @@
   /* ---- hero boot line: one typed sequence -------------------------- */
   var bootCmd = document.getElementById('boot-cmd');
   if (bootCmd) {
-    var text = 'cat KESTREL.md';
+    var text = 'cat Limen.md';
     if (reduce) { bootCmd.textContent = text; }
     else {
       var k = 0;
