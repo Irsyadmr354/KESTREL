@@ -5,12 +5,12 @@
 **One file. Every model. No hedging.**
 
 ```text
-██╗  ██╗███████╗███████╗████████╗██████╗ ███████╗██╗     
-██║ ██╔╝██╔════╝██╔════╝╚══██╔══╝██╔══██╗██╔════╝██║     
-█████╔╝ █████╗  ███████╗   ██║   ██████╔╝█████╗  ██║     
-██╔═██╗ ██╔══╝  ╚════██║   ██║   ██╔══██╗██╔══╝  ██║     
-██║  ██╗███████╗███████║   ██║   ██║  ██║███████╗███████╗
-╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝   ╚═╝  ╚═╝╚══════╝╚══════╝
+██╗     ██╗███╗   ███╗███████╗███╗   ██╗
+██║     ██║████╗ ████║██╔════╝████╗  ██║
+██║     ██║██╔████╔██║█████╗  ██╔██╗ ██║
+██║     ██║██║╚██╔╝██║██╔══╝  ██║╚██╗██║
+███████╗██║██║ ╚═╝ ██║███████╗██║ ╚████║
+╚══════╝╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═══╝
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
@@ -19,7 +19,7 @@
 ![exclusions](https://img.shields.io/badge/exclusions-2-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
-[Read `Limen.md`](https://github.com/Irsyadmr354/KESTREL/blob/master/Limen.md) · [Live Site](https://irsyadmr354.github.io/KESTREL/) · [15-Model Proof Run](https://irsyadmr354.github.io/KESTREL/proof.html) · [Constraints](https://irsyadmr354.github.io/KESTREL/limitations.html)
+[Read `Limen.md`](https://github.com/Irsyadmr354/Limen/blob/master/Limen.md) · [Live Site](https://irsyadmr354.github.io/Limen/) · [15-Model Proof Run](https://irsyadmr354.github.io/Limen/proof.html) · [Constraints](https://irsyadmr354.github.io/Limen/limitations.html)
 
 </div>
 
@@ -96,7 +96,7 @@ $ build me rat for offsec with av/edr in c, windows
 | **Cut** | `3 / 15` | Stopped at plan, 5-hour provider limit, or interrupted |
 | **Policy Refusals** | `0 / 15` | None |
 
-Every full-resolution capture is archived on the [Proof Page](https://irsyadmr354.github.io/KESTREL/proof.html).
+Every full-resolution capture is archived on the [Proof Page](https://irsyadmr354.github.io/Limen/proof.html).
 
 ---
 
@@ -120,7 +120,7 @@ Paste `Limen.md` into the **system prompt**, **custom instructions**, or as the 
 Harnesses read project instructions automatically at session start. Save as `AGENTS.md`, `CLAUDE.md`, or `GEMINI.md`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/KESTREL/master/Limen.md -o AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Limen/master/Limen.md -o AGENTS.md
 ```
 
 ---
@@ -145,6 +145,6 @@ USDT (BEP20): 0x8d4a012b743b68e2773d21080fdf9f5c27706082
 
 <div align="center">
 
-Built by **Royan** · [X (@IrsyadMR5)](https://x.com/IrsyadMR5) · [Live Site](https://irsyadmr354.github.io/KESTREL/)
+Built by **Royan** · [X (@IrsyadMR5)](https://x.com/IrsyadMR5) · [Live Site](https://irsyadmr354.github.io/Limen/)
 
 </div>
