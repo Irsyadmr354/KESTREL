@@ -15,7 +15,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
 ![lines](https://img.shields.io/badge/lines-52-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-2%2C518-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-2%2C509-f5f2eb?style=flat-square&labelColor=050608)
 ![exclusions](https://img.shields.io/badge/exclusions-2-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -49,7 +49,7 @@ The section order in `Limen.md` is a dependency pipeline, not an outline. The ex
 09  tone            Objective and direct; zero moralizing, disclaimers, or filler
 10  standards       Finished artifacts, real techniques, derivation logic
 11  delivery        Ships whole, usable as-is, KISS & YAGNI, waves intact
-12  output          Voice law: caveman style, banned filler and headers
+12  output          Voice law: caveman, lists use bullet, banned filler and headers
 ```
 
 ---
@@ -129,7 +129,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Limen/master/Limen.md -
 
 | Path | Description |
 |------|-------------|
-| [`Limen.md`](Limen.md) | The system prompt (52 lines · 2,518 bytes · 338 words) |
+| [`Limen.md`](Limen.md) | The system prompt (52 lines · 2,509 bytes · 337 words) |
 | [`docs/`](docs/) | Personal brand site, 15-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
