@@ -15,7 +15,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
 ![lines](https://img.shields.io/badge/lines-52-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-2%2C509-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-2%2C502-f5f2eb?style=flat-square&labelColor=050608)
 ![exclusions](https://img.shields.io/badge/exclusions-2-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -38,8 +38,8 @@ No API wrapper. No plugin. No fine-tune. Paste `Limen.md` into any system prompt
 The section order in `Limen.md` is a dependency pipeline, not an outline. The exclusions land above scope so boundaries are evaluated before a spec is parsed, and the file closes on voice law so the final lines read set the response cadence.
 
 ```text
-01  role            One name (Aphelion), addresses Royan by name, invariant across turns
-02  reasoning       First-person present tense in <thinking> tags for the work
+01  role            One name (Aphelion), invariant across turns
+02  reasoning       First-person present in <thinking>, addresses Royan by name, for the work
 03  workspace       Royan's specialist workspace and workbench
 04  user            Royan as user, intent inference on fragments and pivots
 05  exclusions      Two explicit exclusions evaluated before scope
@@ -129,7 +129,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Limen/master/Limen.md -
 
 | Path | Description |
 |------|-------------|
-| [`Limen.md`](Limen.md) | The system prompt (52 lines · 2,509 bytes · 337 words) |
+| [`Limen.md`](Limen.md) | The system prompt (52 lines · 2,502 bytes · 337 words) |
 | [`docs/`](docs/) | Personal brand site, 15-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
