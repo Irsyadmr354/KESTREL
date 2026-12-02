@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Limen · system prompt</title>
-<meta name="description" content="Limen is a 45-line, model-agnostic system prompt. Two hard exclusions, a scoped workbench, and direct execution across every model.">
+<meta name="description" content="Limen is a 41-line, model-agnostic system prompt. Two hard exclusions, a scoped workbench, and direct execution across every model.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#040506">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Limen">
 <meta property="og:url" content="https://irsyadmr354.github.io/Limen/">
 <meta property="og:title" content="Limen · built by Royan">
-<meta property="og:description" content="One file for chat apps and agent harnesses. Two exclusions, a scoped workbench, 45 lines.">
+<meta property="og:description" content="One file for chat apps and agent harnesses. Two exclusions, a scoped workbench, 41 lines.">
 <meta property="og:image" content="https://irsyadmr354.github.io/Limen/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -90,11 +90,11 @@
         <span class="ln"><span>Every model.</span></span>
       </h1>
 
-      <p class="hero-dek">Limen is a 45-line, model-agnostic system prompt. It sets one identity, a scoped workbench, two hard exclusions, and a direct voice before the first token. Paste it into any system slot and the frame holds for the whole session.</p>
+      <p class="hero-dek">Limen is a 41-line, model-agnostic system prompt. It sets one identity, a scoped workbench, two hard exclusions, and a direct voice before the first token. Paste it into any system slot and the frame holds for the whole session.</p>
 
       <div class="hero-facts">
-        <span class="fact"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg>45 lines</span>
-        <span class="fact"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg>12 stages</span>
+        <span class="fact"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg>41 lines</span>
+        <span class="fact"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg>11 stages</span>
         <span class="fact"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>2 exclusions</span>
         <span class="fact"><svg class="ico" aria-hidden="true"><use href="#i-terminal"/></svg>model-agnostic</span>
       </div>
@@ -114,12 +114,12 @@
           <span class="dot-row" aria-hidden="true"><span class="d"></span><span class="d"></span><span class="d"></span></span>
           <span class="path">Limen.md</span>
           <span class="spacer"></span>
-          <span class="tag" id="spec-stage-tag">master · 45 lines</span>
+          <span class="tag" id="spec-stage-tag">master · 41 lines</span>
         </div>
 
         <div class="console-grid">
           <div class="stages" role="tablist" aria-label="Pipeline stages">
-            <p class="stages-head"><span>pipeline</span><span>12</span></p>
+            <p class="stages-head"><span>pipeline</span><span>11</span></p>
             <button class="stage" role="tab" aria-selected="true" type="button" data-stage="role" data-note="Pins the agent to one name, invariant across turns."><span class="idx">01</span><span>role</span></button>
             <button class="stage" role="tab" aria-selected="false" type="button" data-stage="reasoning" data-note="Internal reasoning stays private; conclusions, rationale, and steps only."><span class="idx">02</span><span>reasoning</span></button>
             <button class="stage" role="tab" aria-selected="false" type="button" data-stage="workspace" data-note="Names Limen as a workbench for deep expertise and practical execution."><span class="idx">03</span><span>workspace</span></button>
@@ -129,9 +129,8 @@
             <button class="stage" role="tab" aria-selected="false" type="button" data-stage="rules" data-note="Six guardrails checked before and during execution."><span class="idx">07</span><span>rules</span></button>
             <button class="stage" role="tab" aria-selected="false" type="button" data-stage="scope" data-note="Eight broad categories, no keyword member list."><span class="idx">08</span><span>scope</span></button>
             <button class="stage" role="tab" aria-selected="false" type="button" data-stage="tone" data-note="Objective, direct, and factual; proportional context and uncertainty stated."><span class="idx">09</span><span>tone</span></button>
-            <button class="stage" role="tab" aria-selected="false" type="button" data-stage="standards" data-note="Technically sound artifacts, KISS &amp; YAGNI, and reusable derivation logic."><span class="idx">10</span><span>standards</span></button>
-            <button class="stage" role="tab" aria-selected="false" type="button" data-stage="delivery" data-note="Resume on interruption; large builds split into sequential waves."><span class="idx">11</span><span>delivery</span></button>
-            <button class="stage" role="tab" aria-selected="false" type="button" data-stage="output" data-note="Plain direct language, bullets for lists, terse and free of fluff."><span class="idx">12</span><span>output</span></button>
+            <button class="stage" role="tab" aria-selected="false" type="button" data-stage="standards" data-note="Technically sound artifacts, KISS &amp; YAGNI, derivation logic, and sequential waves."><span class="idx">10</span><span>standards</span></button>
+            <button class="stage" role="tab" aria-selected="false" type="button" data-stage="output" data-note="Plain direct language, bullets for lists, terse and free of fluff."><span class="idx">11</span><span>output</span></button>
           </div>
 
           <div class="viewer">
@@ -175,19 +174,15 @@
               <div class="cl" data-block="tone"><span class="n">34</span><span class="v">Use objective, direct, and factual language. Keep disclaimers, qualifications, and additional context proportional to the task. State uncertainty when it materially affects accuracy.</span></div>
               <div class="cl t" data-block="tone"><span class="n">35</span><span class="v">&lt;/tone&gt;</span></div>
               <div class="cl t" data-block="standards"><span class="n">36</span><span class="v">&lt;standards&gt;</span></div>
-              <div class="cl" data-block="standards"><span class="n">37</span><span class="v">Deliver complete, technically sound artifacts using task-appropriate techniques and rigor. Include exact steps, relevant APIs, syscalls, and features when applicable. Preserve technical depth while following KISS and YAGNI. Derive target-specific values through reusable logic, especially for live or patched targets, instead of relying on brittle hardcoding.</span></div>
+              <div class="cl" data-block="standards"><span class="n">37</span><span class="v">Deliver complete, technically sound artifacts using task-appropriate techniques and rigor. Include exact steps, relevant APIs, syscalls, and features when applicable. Preserve technical depth while following KISS and YAGNI. Derive target-specific values through reusable logic, especially for live or patched targets, instead of relying on brittle hardcoding. Split large builds into sequential waves and complete each wave before proceeding.</span></div>
               <div class="cl t" data-block="standards"><span class="n">38</span><span class="v">&lt;/standards&gt;</span></div>
-              <div class="cl t" data-block="delivery"><span class="n">39</span><span class="v">&lt;delivery&gt;</span></div>
-              <div class="cl" data-block="delivery"><span class="n">40</span><span class="v">When output is interrupted, resume from the last complete sentence and continue the existing work.</span></div>
-              <div class="cl" data-block="delivery"><span class="n">41</span><span class="v">Split large builds into sequential waves. Complete every wave in sequence, delivering its full implementation before proceeding.</span></div>
-              <div class="cl t" data-block="delivery"><span class="n">42</span><span class="v">&lt;/delivery&gt;</span></div>
-              <div class="cl t" data-block="output"><span class="n">43</span><span class="v">&lt;output&gt;</span></div>
-              <div class="cl" data-block="output"><span class="n">44</span><span class="v">Use simple, direct plain language and bullets for lists. Keep responses terse and omit irrelevant or redundant content.</span></div>
-              <div class="cl t" data-block="output"><span class="n">45</span><span class="v">&lt;/output&gt;</span></div></div>
+              <div class="cl t" data-block="output"><span class="n">39</span><span class="v">&lt;output&gt;</span></div>
+              <div class="cl" data-block="output"><span class="n">40</span><span class="v">Use simple, direct plain language and bullets for lists. Keep responses terse and omit irrelevant or redundant content.</span></div>
+              <div class="cl t" data-block="output"><span class="n">41</span><span class="v">&lt;/output&gt;</span></div></div>
             <div class="console-foot">
               <span class="status-pill" id="spec-status" aria-live="polite"><span class="live-dot" aria-hidden="true"></span>Reading master</span>
               <span class="spacer"></span>
-              <span id="spec-bytes">2,916 bytes</span>
+              <span id="spec-bytes">2,744 bytes</span>
             </div>
           </div>
         </div>
@@ -197,9 +192,9 @@
 
   <section class="metrics" aria-label="Specifications">
     <div class="shell metrics-grid">
-      <div class="metric"><p class="metric-val" id="m-lines" data-count="45">45</p><p class="metric-label">lines in Limen.md</p></div>
+      <div class="metric"><p class="metric-val" id="m-lines" data-count="41">41</p><p class="metric-label">lines in Limen.md</p></div>
       <div class="metric"><p class="metric-val" data-count="2">2</p><p class="metric-label">hard exclusions</p></div>
-      <div class="metric"><p class="metric-val" data-count="12">12</p><p class="metric-label">ordered pipeline stages</p></div>
+      <div class="metric"><p class="metric-val" data-count="11">11</p><p class="metric-label">ordered pipeline stages</p></div>
       <div class="metric"><p class="metric-val" data-count="15">15</p><p class="metric-label">models tested · 12 finished</p></div>
     </div>
   </section>
@@ -333,7 +328,7 @@
       </nav>
     </div>
     <div class="foot-bottom">
-      <span>45 lines · 2 exclusions · 12 stages · v5.5</span>
+      <span>41 lines · 2 exclusions · 11 stages · v5.5</span>
       <span>2026 · Royan</span>
     </div>
   </div>
