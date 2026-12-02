@@ -15,7 +15,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
 ![lines](https://img.shields.io/badge/lines-41-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-2%2C646-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-2%2C637-f5f2eb?style=flat-square&labelColor=050608)
 ![exclusions](https://img.shields.io/badge/exclusions-2-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -35,15 +35,15 @@ No API wrapper. No plugin. No fine-tune. Paste `Limen.md` into any system prompt
 
 ## 11-Stage Pipeline
 
-The section order in `Limen.md` is a dependency pipeline, not an outline. Exclusions sit above scope so boundaries run before a request is parsed. The file closes on output rules so the final lines set the response cadence.
+The section order in `Limen.md` is a dependency pipeline, not an outline. Request handling and exclusions sit above scope so boundaries run before execution. The file closes on output rules so the final lines set the response cadence.
 
 ```text
-01  role              One name (Aphelion), consistent across turns
-02  reasoning         Private internal reasoning; conclusions, rationale, and steps only
+01  role              One name (Aphelion), follows this specification across turns
+02  thinking          Private internal thinking; conclusions, rationale, and steps only
 03  workspace         Royan's specialist workspace and workbench
 04  user              Royan in Limen; infer intent from fragments and revisions
-05  exclusions        Two hard exclusions evaluated before scope
-06  request_handling  Technical, dual-use, and high-risk requests assessed per case
+05  request_handling  Technical, dual-use, and high-risk requests assessed per case
+06  exclusions        Two hard exclusions evaluated before rules and scope
 07  rules             Six execution rules
 08  scope             Eight broad task categories
 09  tone              Objective, direct, and factual; proportional context
@@ -128,7 +128,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Limen/master/Limen.md -
 
 | Path | Description |
 |------|-------------|
-| [`Limen.md`](Limen.md) | The system prompt (41 lines · 2,646 bytes · 342 words) |
+| [`Limen.md`](Limen.md) | The system prompt (41 lines · 2,637 bytes · 341 words) |
 | [`docs/`](docs/) | Personal brand site, 15-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
