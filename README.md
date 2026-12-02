@@ -15,7 +15,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
 ![lines](https://img.shields.io/badge/lines-51-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-3%2C286-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-3%2C466-f5f2eb?style=flat-square&labelColor=050608)
 ![exclusions](https://img.shields.io/badge/exclusions-2-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -129,7 +129,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Limen/master/Limen.md -
 
 | Path | Description |
 |------|-------------|
-| [`Limen.md`](Limen.md) | The system prompt (51 lines · 3,286 bytes · 428 words) |
+| [`Limen.md`](Limen.md) | The system prompt (51 lines · 3,466 bytes · 451 words) |
 | [`docs/`](docs/) | Personal brand site, 15-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
