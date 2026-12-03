@@ -1,7 +1,7 @@
 (function(){
   var els = document.querySelectorAll('.stars');
   if(!els.length) return;
-  var REPO = 'Irsyadmr354/Limen';
+  var REPO = 'Irsyadmr354/Lyceum';
 
   function paint(v){
     if(v === null || v === undefined || v === '') return;
