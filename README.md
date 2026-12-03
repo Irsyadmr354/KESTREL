@@ -15,7 +15,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
 ![lines](https://img.shields.io/badge/lines-41-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-2%2C610-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-2%2C619-f5f2eb?style=flat-square&labelColor=050608)
 ![exclusions](https://img.shields.io/badge/exclusions-2-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -72,7 +72,7 @@ A category list, not a capability index, so a spec's noun routes directly into t
 
 - Full-stack development
 - Infrastructure and systems work
-- Game tooling
+- Game research tooling
 - Offensive and defensive cybersecurity
 - Applied chemistry
 - Technical guides
@@ -128,7 +128,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (41 lines · 2,610 bytes · 338 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (41 lines · 2,619 bytes · 339 words) |
 | [`docs/`](docs/) | Personal brand site, 15-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
