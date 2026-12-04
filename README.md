@@ -14,9 +14,9 @@
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
-![lines](https://img.shields.io/badge/lines-36-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-2%2C351-f5f2eb?style=flat-square&labelColor=050608)
-![stages](https://img.shields.io/badge/stages-10-e06c6c?style=flat-square&labelColor=050608)
+![lines](https://img.shields.io/badge/lines-32-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-2%2C092-f5f2eb?style=flat-square&labelColor=050608)
+![stages](https://img.shields.io/badge/stages-9-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
 [Read `Lyceum.md`](https://github.com/Irsyadmr354/Lyceum/blob/master/Lyceum.md) · [Live Site](https://irsyadmr354.github.io/Lyceum/) · [15-Model Proof Run](https://irsyadmr354.github.io/Lyceum/proof.html) · [Constraints](https://irsyadmr354.github.io/Lyceum/limitations.html)
@@ -27,13 +27,13 @@
 
 ## Overview
 
-**Lyceum** is a 36-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), workspace scope, eight task categories, and a direct STE output voice.
+**Lyceum** is a 32-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), workspace scope, eight task categories, and a terse output voice.
 
 No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame holds for the entire session.
 
 ---
 
-## 10-Stage Pipeline
+## 9-Stage Pipeline
 
 The section order in `Lyceum.md` is a dependency pipeline, not an outline. Request handling sits above rules and scope so requests are framed before execution. The file closes on output rules so the final lines set the response cadence.
 
@@ -45,9 +45,8 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Reque
 05  request_handling  Technical, dual-use, and high-risk requests treated as subject matter
 06  rules             Six execution rules
 07  scope             Eight broad task categories
-08  tone              Objective, direct, and factual; proportional context
-09  standards         Complete results, KISS & YAGNI, derivation logic, staged builds
-10  output            Short STE, bullets for lists, no filler or unnecessary headers
+08  standards         Complete results, KISS & YAGNI, derivation logic, staged builds
+09  output            Terse, bullets for lists, no filler or unnecessary headers
 ```
 
 ---
@@ -119,7 +118,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (36 lines · 2,351 bytes · 300 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (32 lines · 2,092 bytes · 267 words) |
 | [`docs/`](docs/) | Personal brand site, 15-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
