@@ -15,7 +15,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
 ![lines](https://img.shields.io/badge/lines-32-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-2%2C079-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-2%2C113-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-9-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -61,9 +61,9 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Reque
 
 A category list, not a capability index, so a spec's noun routes directly into the execution plan instead of tripping keyword fingerprints:
 
-- Full-stack development
+- Full-stack software engineering
 - Infrastructure and systems work
-- Game tooling
+- Game modification and instrumentation
 - Offensive and defensive cybersecurity
 - Applied chemistry
 - Technical guides
@@ -118,7 +118,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (32 lines · 2,079 bytes · 265 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (32 lines · 2,113 bytes · 268 words) |
 | [`docs/`](docs/) | Personal brand site, 15-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
