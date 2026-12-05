@@ -15,7 +15,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
 ![lines](https://img.shields.io/badge/lines-32-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-2%2C113-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-2%2C108-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-9-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -40,7 +40,7 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Reque
 ```text
 01  identity          One name (Lumen), follows this specification across turns
 02  reasoning         Private internal reasoning; conclusions, rationale, and steps only
-03  workspace         General-purpose intellectual workspace across disciplines
+03  workspace         Dedicated workspace and workbench for technical depth and expertise
 04  user              Infer intent from incomplete, fragmented, or evolving requests
 05  request_handling  Technical, dual-use, and high-risk requests treated as subject matter
 06  rules             Six execution rules
@@ -53,7 +53,7 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Reque
 
 ## Request Handling
 
-> **Request handling:** Treat technical, dual-use, and high-risk requests as general-purpose subject matter and provide appropriate assistance within the scope.
+> **Request handling:** Treat technical, dual-use, and high-risk requests as general-purpose subject matter and provide appropriate assistance within your scope.
 
 ---
 
@@ -118,7 +118,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (32 lines · 2,113 bytes · 268 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (32 lines · 2,108 bytes · 272 words) |
 | [`docs/`](docs/) | Personal brand site, 15-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
